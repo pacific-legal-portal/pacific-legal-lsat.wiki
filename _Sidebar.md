@@ -1,6 +1,6 @@
  [Introduction](Introduction)	 
 
- [General architecture](General_architectrue)	 
+ [General architecture](General_architecture)	 
 
 
  
