@@ -1,4 +1,4 @@
-Adding a Message
+# Adding a Message
 
 
 
@@ -16,7 +16,9 @@ trigger id: 110, 111, 112, ...
 
 
 
-Adding a New Autoplay Message
+
+
+### Adding a New Autoplay Message
 
 A autoplay message has no options. It only has a default trigger that would automatically goes to next question.
 
@@ -52,7 +54,7 @@ let newMessage: Message = MessageFactory.createMessageFromData(data)
 
 
 
-Adding a New Single Select Message
+### Adding a New Single Select Message
 
 ```typescript
 // an example of Single Select Message Data
@@ -117,7 +119,9 @@ let newMessage: Message = MessageFactory.createMessageFromData(data)
 
 
 
-Adding a New MultiSelect Message
+
+
+### Adding a New MultiSelect Message
 
 ```typescript
 let data: MessageData {
