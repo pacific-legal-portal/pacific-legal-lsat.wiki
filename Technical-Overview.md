@@ -1,3 +1,4 @@
+# Technical Overview
 This project is bootstrapped with [Create React App](https://github.com/facebook/create-react-app) and TypeScript. It's a static single page application that is hosted using github pages. We use TravisCI for continuous integration and continuous deployment. 
 
 ## Installation
