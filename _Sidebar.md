@@ -13,13 +13,12 @@
  #### [Domain model](Domain_model)
 
 * [Message](Message)
-
+* [MessageFactory](MessageFactory)
 * [Option](Option)
-
 * [Trigger](Trigger)
-
 * [Response](Response)
 
  #### [Component structure](Component_structure)
 
  #### [Current limitations](Current_limitations)
+

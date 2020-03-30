@@ -18,11 +18,13 @@ Enumerate of message types.
 
 
 
+
+
 ### MessageData
 
 Interface of pure message data, used to create a new message. 
 
-Props
+#### Props
 
 | Name             | Type        | Require  | Description                                                  |
 | ---------------- | ----------- | -------- | ------------------------------------------------------------ |
@@ -31,7 +33,7 @@ Props
 | content          | string      | Required | The message content of an introduct information or a question. |
 | options          | any         | Required | Options of the message.                                      |
 | triggers         | TriggerData | Required | Triggers of the message.                                     |
-| defaultTriggerId | number      | Required | The id of trigger that will be used as default.              |
+| defaultTriggerId | number      | Required | The id of trigger that will be used as default if no trigger is matched. |
 | extraInfo        | any         | Optional | The extra information of linked to the message.              |
 
 
@@ -50,9 +52,12 @@ Message class. (add some description.)
 | _content          | string          | Required | The message content of an introduct information or a question. |
 | _options          | Option          | Required | Options of the message.                                      |
 | _triggers         | TriggerData     | Required | Triggers of the message.                                     |
-| _defaultTriggerId | number          | Required | The id of trigger that will be used as default.              |
+| _defaultTriggerId | number          | Required | The id of trigger that will be used as default if no trigger is matched. |
 | _extraInfo        | any             | Optional | The extra information of linked to the message.              |
 | responseMatcher   | ResponseMatcher | Required | The respnse matcher used to check whether a trigger's condition is matched |
+| _exclusiveOption  | boolean         | Optional | Temporary property to solve the "Other" option in multi-select question. If true, the responseMatcher for a multi-select question will be partial matcher (MatchPartialResponse). |
+
+
 
 
 
@@ -84,6 +89,8 @@ A Trigger object whose id mathes the given id.
 
 
 
+
+
 ```typescript
 public findTrigger(responsePath: ResponsePath): Trigger|never
 ```
@@ -110,6 +117,8 @@ A Trigger object whose condition is mathed by the response matcher under the giv
 
 
 
+
+
 ```typescript
 public getDefaultTrigger()
 ```
@@ -126,3 +135,14 @@ The method getDefaultTrigger returns the default Tirgger whose id is the default
 
 A Trigger object whose id equals to the defaultTriggerId of the message.
 
+
+
+
+
+### Subclasses
+
+- AutoPlayMessage
+
+- SingleSelectQuestion
+
+- MultiSelectQuestion
