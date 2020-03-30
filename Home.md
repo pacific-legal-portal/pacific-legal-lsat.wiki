@@ -6,25 +6,25 @@ This documentation is all about the pacific-legal-lsat project. It gives boths g
 
 <br/>
 
-1. #### Introduction of this project. 
+1. #### [Introduction of this project](Introduction). 
 
    Explaining the background of this project, what's this project does and how it works in general.
 
    <br/>
 
-2. #### Technical overview
+2. #### [Technical overview](Technical-Overview)
 
    Describing the technology stack used by this project, introduing how to set up, run and deploy it.
 
    <br/>
 
-3. #### General architecture of this project
+3. #### [General architecture of this project](General_architecture)
 
    Describing the software design pattern we followed, the data structure of the survey and some main decisions made in development.
 
    <br/>
 
-4. #### Components of conversational survey
+4. #### [Components of conversational survey](All about Conversational Surveys)
 
    Introducing all the components (concepts) that make up the conversational survey, and giving a high level overview of what these pieces are.
 
