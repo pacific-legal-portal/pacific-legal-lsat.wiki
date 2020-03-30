@@ -19,7 +19,7 @@
 * [Option](Option)
 * [Trigger](Trigger)
 * [TriggerFactory](TriggerFactory)
-* [Response](Response)
+* [ResponseItem](ResponseItem)
 
  #### [Component structure](Component_structure)
 
