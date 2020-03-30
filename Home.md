@@ -24,7 +24,7 @@ This documentation is all about the pacific-legal-lsat project. It gives boths g
 
    <br/>
 
-4. #### [Components of conversational survey](All about Conversational Surveys)
+4. #### [Components of conversational survey](All_about_Conversational_Surveys)
 
    Introducing all the components (concepts) that make up the conversational survey, and giving a high level overview of what these pieces are.
 
