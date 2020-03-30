@@ -20,6 +20,7 @@
 * [Trigger](Trigger)
 * [TriggerFactory](TriggerFactory)
 * [ResponseItem](ResponseItem)
+* [ResponsePath](ResponsePath)
 
  #### [Component structure](Component_structure)
 
