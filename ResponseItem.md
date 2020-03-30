@@ -82,7 +82,7 @@ The method createResponseItemFromData creates a new response item that generated
 
 #### Parameters
 
-**responseItemData**: Pure data required by the message to be created.
+**responseItemData**: Pure data required by the response item to be created.
 
 
 
