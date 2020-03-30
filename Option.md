@@ -2,7 +2,7 @@
 
 
 
-The detailed data design of option related classes and interface.
+The detailed data design of option-related classes and interface.
 
 
 
@@ -10,7 +10,7 @@ The detailed data design of option related classes and interface.
 
 ## OptionData
 
-Interface of pure option data, used to create a new option. 
+The interface of pure option data used to create a new option. 
 
 ### Props
 
