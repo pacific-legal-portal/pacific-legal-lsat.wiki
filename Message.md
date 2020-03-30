@@ -86,7 +86,8 @@ The method findTriggerById returns a Tirgger object whose id equals to the speci
 A Trigger object whose id mathes the given id.
 
 
-
+<br/>
+<br/>
 
 
 
@@ -115,8 +116,8 @@ A Trigger object whose condition is mathed by the response matcher under the giv
 
 
 
-
-
+<br/>
+<br/>
 
 
 ```typescript
@@ -136,8 +137,8 @@ The method getDefaultTrigger returns the default Tirgger whose id is the default
 A Trigger object whose id equals to the defaultTriggerId of the message.
 
 
-
-
+<br/>
+<br/>
 
 ### Subclasses
 
