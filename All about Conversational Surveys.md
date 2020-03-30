@@ -76,7 +76,7 @@ The full matcher is used for multi select message, which means only if the chose
 
 *See more details about the data model:*
 
--  [ResponseMatcher](Response_Matcher)
+-  [ResponseMatcher](ResponseMatcher)
 
 <br/>
 
