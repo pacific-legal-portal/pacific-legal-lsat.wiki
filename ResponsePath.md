@@ -1,6 +1,6 @@
 # ResponsePath
 
-The detailed class design of ResponsePath. It represents a path that records the user's input during the processing: the questions the user has taken and the seleted options of each question.
+The detailed class design of ResponsePath. It represents a path that records the user's input during the processing: the questions the user has taken and the selected options of each question.
 
 <br/>
 
@@ -41,7 +41,7 @@ The method findMessageResponse tells whether a specific option of a message whos
 
 #### Return Value
 
-A boolean value. If the user selected the options whose id is `optionId`, return true; otherwise return false.
+A boolean value. If the user selected the options whose id is `optionId`, return true; otherwise, return false.
 
 <br/>
 
@@ -57,9 +57,9 @@ public addResponseItem(responseItem: ResponseItem)
 
 #### Description
 
-The method addResponseItem add a response item to the end of the path.
+The method addResponseItem adds a response item to the end of the path.
 
-***Tips***: ususally used when a user answered a question and is going to next question.
+***Tips***: usually used when a user answered a question and is going to the next question.
 
 
 
@@ -93,5 +93,5 @@ The method getMessageOptions returns the selected options of a specific message.
 
 #### Return Value
 
-An number array of selected options ids of given message. If failed to find the target message, return an Error.
+A number array of selected options ids of a given message. If failed to find the target message, return an Error.
 
