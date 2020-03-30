@@ -4,11 +4,11 @@ The detailed data design of classes and interface for a single response item.
 
 
 
-### ResponseItemData
+## ResponseItemData
 
 Interface of pure response item data, used to create a new ResponseItem. Records user's answers to an specific questions and the id of that question.
 
-#### Props
+### Props
 
 | Name      | Type     | Require  | Description                                                  |
 | --------- | -------- | -------- | ------------------------------------------------------------ |
@@ -19,11 +19,11 @@ Interface of pure response item data, used to create a new ResponseItem. Records
 
 <br/>
 
-### ResponseItem
+## ResponseItem
 
 Response item class.
 
-#### Props
+### Props
 
 | Name       | Type     | Require  | Description                                                  |
 | ---------- | -------- | -------- | ------------------------------------------------------------ |
@@ -32,7 +32,7 @@ Response item class.
 
 <br/>
 
-#### Methods
+### Methods
 
 ```typescript
 public findResponseOption(optionId: number):boolean
@@ -40,19 +40,19 @@ public findResponseOption(optionId: number):boolean
 
 
 
-##### Description
+#### Description
 
 The method findResponseOption tells whether a specific option id exists in a response item.
 
 
 
-##### Parameters
+#### Parameters
 
-optionId: The ID of the target option to find. The ID is number which is unique to the options.
+**optionId**: The ID of the target option to find. The ID is number which is unique to the options.
 
 
 
-##### Return Value
+#### Return Value
 
 A boolean value. If optionsId exists in _optionIds, return true; otherwise return false.
 
@@ -62,11 +62,11 @@ A boolean value. If optionsId exists in _optionIds, return true; otherwise retur
 
 <br/>
 
-### ResponseItemFactory
+## ResponseItemFactory
 
 This class is used to create a new response item from pure ResponseItemData.
 
-#### Methods
+### Methods
 
 ```typescript
 static createResponseItemFromData (responseItemData: ResponseItemData)
@@ -74,18 +74,18 @@ static createResponseItemFromData (responseItemData: ResponseItemData)
 
 
 
-##### Description
+#### Description
 
 The method createResponseItemFromData creates a new response item that generated from the given data.
 
 
 
-##### Parameters
+#### Parameters
 
-responseItemData: Pure data required by the message to be created.
+**responseItemData**: Pure data required by the message to be created.
 
 
 
-##### Return Value
+#### Return Value
 
 A  Response object whose value of each properties equals to the corresponding field in the passed in ResponseItemData object.

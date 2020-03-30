@@ -8,11 +8,11 @@ The detailed data design of option related classes and interface.
 
 
 
-### OptionData
+## OptionData
 
 Interface of pure option data, used to create a new option. 
 
-#### Props
+### Props
 
 | Name  | Type   | Require  | Description                     |
 | ----- | ------ | -------- | ------------------------------- |
@@ -23,11 +23,11 @@ Interface of pure option data, used to create a new option.
 
 
 
-### Option
+## Option
 
 Option class. 
 
-#### Props
+### Props
 
 | Name   | Type   | Require  | Description                    |
 | ------ | ------ | -------- | ------------------------------ |

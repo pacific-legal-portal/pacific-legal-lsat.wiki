@@ -4,11 +4,11 @@ The detailed data design of option related classes and interface.
 
 
 
-### TriggerData
+## TriggerData
 
 Interface of pure trigger data, used to create a new trigger.
 
-#### Props
+### Props
 
 | Name              | Type             | Require  | Description                                                  |
 | ----------------- | ---------------- | -------- | ------------------------------------------------------------ |
@@ -26,13 +26,13 @@ Interface of pure trigger data, used to create a new trigger.
 
 
 
-### Trigger
+## Trigger
 
 Trigger class.
 
 
 
-#### Props
+### Props
 
 | Name               | Type             | Require  | Description                                                  |
 | ------------------ | ---------------- | -------- | ------------------------------------------------------------ |

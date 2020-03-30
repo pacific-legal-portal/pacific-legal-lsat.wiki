@@ -6,7 +6,7 @@ The detailed class design of TriggerFactory. This class is used to create a new 
 
 
 
-#### Methods
+### Methods
 
 <br/>
 
@@ -16,19 +16,19 @@ static createTriggersFromData(triggerDatas: TriggerData[])
 
 
 
-##### Description
+#### Description
 
 The method createTriggersFromData creates a new array of tiggers that generated from the given trigger data list .
 
 
 
-##### Parameters
+#### Parameters
 
 **data**: An array of pure trigger data.
 
 
 
-##### Return Value
+#### Return Value
 
 A  array of Trigger object.
 
@@ -44,19 +44,19 @@ static createTriggerFromData(triggerDatas: TriggerData[])
 
 
 
-##### Description
+#### Description
 
 The method createTriggersFromData creates a single tigger that generated from the given trigger data .
 
 
 
-##### Parameters
+#### Parameters
 
 **data**: Pure trigger data used to create a new trigger.
 
 
 
-##### Return Value
+#### Return Value
 
 A  Trigger object whose value of each properties equals to the corresponding field in the passed in TriggerData object.
 

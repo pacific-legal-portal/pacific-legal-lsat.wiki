@@ -6,7 +6,7 @@ The detailed data design of message related classes and interface.
 
 
 
-### MessageType
+## MessageType
 
 Enumerate of message types.
 
@@ -20,11 +20,11 @@ Enumerate of message types.
 
 
 
-### MessageData
+## MessageData
 
 Interface of pure message data, used to create a new message. 
 
-#### Props
+### Props
 
 | Name             | Type        | Require  | Description                                                  |
 | ---------------- | ----------- | -------- | ------------------------------------------------------------ |
@@ -40,11 +40,11 @@ Interface of pure message data, used to create a new message.
 
 
 
-### Message
+## Message
 
 Message class. (add some description.)
 
-#### Props
+### Props
 
 | Name              | Type            | Require  | Description                                                  |
 | ----------------- | --------------- | -------- | ------------------------------------------------------------ |
@@ -61,7 +61,7 @@ Message class. (add some description.)
 
 
 
-#### Methods
+### Methods
 
 ```typescript
 public findTriggerById(id: number)
@@ -69,19 +69,19 @@ public findTriggerById(id: number)
 
 
 
-##### Description
+#### Description
 
 The method findTriggerById returns a Tirgger object whose id equals to the specific number.
 
 
 
-##### Parameters
+#### Parameters
 
 **id**: The ID of the target trigger to find. The ID is number which is unique to the triggers.
 
 
 
-##### Return Value
+#### Return Value
 
 A Trigger object whose id mathes the given id.
 
@@ -98,19 +98,19 @@ public findTrigger(responsePath: ResponsePath): Trigger|never
 
 
 
-##### Description
+#### Description
 
 The method findeTrigger returns a Tirgger that should be triggerd according to a specific response path.
 
 
 
-##### Parameters
+#### Parameters
 
 **responsePath**: The user's response of the message. (???how to explain it?)
 
 
 
-##### Return Value
+#### Return Value
 
 A Trigger object whose condition is mathed by the response matcher under the given response path. If no trigger's condition is matched, return the trigger whose id equals to the defaultTriggerId of the message.
 
@@ -126,13 +126,13 @@ public getDefaultTrigger()
 
 
 
-##### Description
+#### Description
 
 The method getDefaultTrigger returns the default Tirgger whose id is the defaultTriggerId of the message.
 
 
 
-##### Return Value
+#### Return Value
 
 A Trigger object whose id equals to the defaultTriggerId of the message.
 
@@ -140,7 +140,7 @@ A Trigger object whose id equals to the defaultTriggerId of the message.
 <br/>
 <br/>
 
-### Subclasses
+## Subclasses
 
 - AutoPlayMessage
 

@@ -2,7 +2,7 @@
 
 
 
-#### Message
+### Message
 
 
 
@@ -24,7 +24,7 @@ See more details about the data model:
 
 
 
-#### Options
+### Options
 
 
 
@@ -38,7 +38,7 @@ See more details about the data model:
 
 
 
-#### Trigger
+### Trigger
 
 Triggers are used to decide what happens after a message appears. If it’s a question, the triggers decide, based on the user's answer, which message to show next, whether we go to next sub-module, and whether we need to exit the survey.
 
@@ -46,7 +46,7 @@ Triggers have two parts. The first part, called a condition, contains one or mor
 
 
 
-##### Default Trigger
+#### Default Trigger
 
 (to be added)
 
@@ -58,7 +58,7 @@ See more details about the data model:
 
 
 
-#### ResponseMatcher
+### ResponseMatcher
 
 ResponseMatcher is used to check whether the chosen answers matches a trigger's condition. It has two types: partial matcher and full matcher.
 
@@ -74,19 +74,19 @@ See more details about the data model:
 
 
 
-#### Extra Info
+### Extra Info
 
 (To be added)
 
 
 
-#### Todo items
+### Todo items
 
 (to be added)
 
 
 
-#### Result report
+### Result report
 
 (to be added)
 
