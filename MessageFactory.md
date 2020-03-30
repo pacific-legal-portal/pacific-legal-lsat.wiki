@@ -22,7 +22,7 @@ The method createMessageFromData creates a new message that generated from the g
 
 ##### Parameters
 
-data: Pure data required by the message to be created.
+**data**: Pure data required by the message to be created.
 
 
 

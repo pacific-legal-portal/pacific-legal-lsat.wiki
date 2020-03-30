@@ -1,5 +1,7 @@
  #### [Introduction](Introduction)	 
 
+#### [Technical Overview](Technical-Overview)	
+
  #### [General architecture](General_architecture)	 
 
  #### [All about Conversational Surveys](All_about_Conversational_Surveys)
@@ -16,6 +18,7 @@
 * [MessageFactory](MessageFactory)
 * [Option](Option)
 * [Trigger](Trigger)
+* [TriggerFactory](TriggerFactory)
 * [Response](Response)
 
  #### [Component structure](Component_structure)
