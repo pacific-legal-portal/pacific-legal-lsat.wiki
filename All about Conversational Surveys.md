@@ -50,7 +50,7 @@ Triggers are used to decide what happens after a message appears. If it’s a qu
 2. results - given this response, we may want to provide some feedback. It can be a reply in the chat, a more detailed result that will be revealed on the results page, or a todo item.
 3. action - given this response to this question, what should be shown to the user next? Either the another question, or the results page.
 
-A trigger will be triggered when its condition matches with the chosen answers. The match rule depends on the [response matcher](#response-matcher-overview) of the question the trigger belongs to,
+A trigger will be triggered when its condition matches with the chosen answers. The match rule depends on the response matcher of the question the trigger belongs to,
 
 <br/>
 
@@ -70,7 +70,7 @@ For example, a multi select question *Q1* has three options *A*, *B* and *C*, on
 
 <br/>
 
-## {#response-matcher-overview} ResponseMatcher
+## ResponseMatcher
 
 ResponseMatcher is used to check whether the chosen answers matches with a trigger's condition. It has two types: partial matcher and full matcher.
 
