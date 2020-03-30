@@ -1,1 +1,59 @@
-Welcome to the pacific-legal-lsat wiki!
+Welcome to the pacific-legal-lsat wiki!  
+
+<br/>
+
+This documentation is all about the pacific-legal-lsat project. It gives boths general overview of this project and detailed code design. **Here're what you can find in this documentation:**
+
+<br/>
+
+1. #### Introduction of this project. 
+
+   Explaining the background of this project, what's this project does and how it works in general.
+
+   <br/>
+
+2. #### Technical overview
+
+   Describing the technology stack used by this project, introduing how to set up, run and deploy it.
+
+   <br/>
+
+3. #### General architecture of this project
+
+   Describing the software design pattern we followed, the data structure of the survey and some main decisions made in development.
+
+   <br/>
+
+4. #### Components of conversational survey
+
+   Introducing all the components (concepts) that make up the conversational survey, and giving a high level overview of what these pieces are.
+
+   <br/>
+
+5. #### Instructions to make a survey
+
+   Giving instructions to help you make a survey or extend the exist survey. Like how to add a new message or a new sub-module.
+
+   <br/>
+
+6. #### Domain model
+
+   Describing detailed data structure design used in the project. Including explanation of properties and methods in each class and interface.
+
+   <br/>
+
+7. #### Component structure
+
+   Describing detailed structure of each react components - what does it do, how it works....
+
+   <br/>
+
+8. #### Current Limitation
+
+   Listing limitaions of current version.
+
+   <br/>
+
+9. #### Possible Future extensions 
+
+   Giving some suggestions on the possible future expansion and development directions.
