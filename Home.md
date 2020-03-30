@@ -2,19 +2,19 @@ Welcome to the pacific-legal-lsat wiki!
 
 <br/>
 
-This documentation is all about the pacific-legal-lsat project. It gives boths general overview of this project and detailed code design. **Here're what you can find in this documentation:**
+This documentation is all about the pacific-legal-lsat project. It gives both a general overview of this project and detailed code design. **Here are what you can find in this documentation:**
 
 <br/>
 
 1. #### [Introduction of this project](Introduction). 
 
-   Explaining the background of this project, what's this project does and how it works in general.
+   Explaining the background of this project, what this project does and how it works in general.
 
    <br/>
 
 2. #### [Technical overview](Technical-Overview)
 
-   Describing the technology stack used by this project, introduing how to set up, run and deploy it.
+   Describing the technology stack used by this project, introducing how to set up, run and deploy it.
 
    <br/>
 
@@ -44,16 +44,16 @@ This documentation is all about the pacific-legal-lsat project. It gives boths g
 
 7. #### Component structure
 
-   Describing detailed structure of each react components - what does it do, how it works....
+   Describing detailed structure of each react components - what does it do, how it works...
 
    <br/>
 
-8. #### Current Limitation
+8. #### Current Limitations
 
-   Listing limitaions of current version.
+   Listing limitaions of the current version.
 
    <br/>
 
 9. #### Possible Future extensions 
 
-   Giving some suggestions on the possible future expansion and development directions.
+   Some suggestions on the possible future expansion and development directions are discussed
