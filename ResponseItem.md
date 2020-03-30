@@ -6,7 +6,7 @@ The detailed data design of classes and interface for a single response item.
 
 ## ResponseItemData
 
-Interface of pure response item data, used to create a new ResponseItem. Records user's answers to an specific questions and the id of that question.
+Interface of pure response item data, used to create a new ResponseItem. Records the selected options of an specific questions and the id of that question.
 
 ### Props
 
