@@ -4,7 +4,7 @@
 
  #### [General architecture](General_architecture)	 
 
- #### [All about Conversational Surveys](All about Conversational Surveys)
+ #### [All about Conversational Surveys](All_about_Conversational_Surveys)
 
  #### [How to make a survey](How_to_make_a_survey)
 
