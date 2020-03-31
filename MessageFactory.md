@@ -16,7 +16,7 @@ static createMessageFromData(data: MessageData): Message|never
 
 #### Description
 
-The method createMessageFromData creates a new message that generated from the given data. It checks the "type" field in data and creates the corresponding message (AutoPlayMessage, SingleSelectQuestion, MultiSelectQuestion). If failed to create a new message, it throws an error.
+The method createMessageFromData creates a new message generated from the given data. It checks the "type" field in data and creates the corresponding message (AutoPlayMessage, SingleSelectQuestion, MultiSelectQuestion). If it fails to create a new message, it throws an error.
 
 
 
@@ -28,7 +28,7 @@ The method createMessageFromData creates a new message that generated from the g
 
 #### Return Value
 
-A  Subclass object of Message whose value of each property equals to the corresponding field in the passed in MessageData object. If creating failed, retuning an Error.
+A Subclass object of Message whose value of each property equals to the corresponding field in the passed in MessageData object. If the creating failed, return an Error.
 
 
 
