@@ -1,6 +1,6 @@
 # TodoComponent
 
-This component shows todo items in the result page. It can works both as the do now box and do later box. Its style changes based on the data passed to it.
+This component shows todo items in the result page. It can work in both the do now box and do later box. Its style changes based on the data passed to it.
 
 ### Props
 
