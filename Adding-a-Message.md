@@ -2,11 +2,11 @@
 
 
 
-To create a new message, you should firstly translate the message script into [MessageData](Message_Data), then create a new Message from it using [MessageFactory](Message_Factory). 
+To create a new message, you should first translate the message script into [MessageData](Message_Data), then create a new Message from it using [MessageFactory](Message_Factory). 
 
-There are three different types of message, indicated by `type` ([MessageType](Message_Type)).
+There are three different types of messages, indicated by `type` ([MessageType](Message_Type)).
 
-Each question has a unique question id, as well as each option and trigger. If manually creating a new massage, the id follows the pattern below:
+Each question has a unique question id, as well as each option and trigger ids. If manually creating a new message, the id follows the pattern below:
 
 ```
 question id: 1
@@ -20,7 +20,7 @@ trigger id: 110, 111, 112, ...
 
 ### Adding a New Autoplay Message
 
-A autoplay message has no options. It only has a default trigger that would automatically goes to next question.
+A autoplay message has no options. It only has a default trigger that would automatically direct to the next question.
 
 ```typescript
 // an example of Autoplay Message data
