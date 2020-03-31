@@ -30,10 +30,10 @@ Interface of pure message data, used to create a new message.
 | ---------------- | ----------- | -------- | ------------------------------------------------------------ |
 | type             | MessageType | Required | Tells the type of a message.                                 |
 | id               | number      | Required | Unique identifier of a message                               |
-| content          | string      | Required | The message content of an introduct information or a question. |
+| content          | string      | Required | The message content of an introduction information or a question. |
 | options          | any         | Required | Options of the message.                                      |
 | triggers         | TriggerData | Required | Triggers of the message.                                     |
-| defaultTriggerId | number      | Required | The id of trigger that will be used as default if no trigger is matched. |
+| defaultTriggerId | number      | Required | The ID of trigger that will be used as default if no trigger is matched. |
 | extraInfo        | any         | Optional | The extra information of linked to the message.              |
 
 
@@ -52,9 +52,9 @@ Message class. (add some description.)
 | _content          | string          | Required | The message content of an introduct information or a question. |
 | _options          | Option          | Required | Options of the message.                                      |
 | _triggers         | TriggerData     | Required | Triggers of the message.                                     |
-| _defaultTriggerId | number          | Required | The id of trigger that will be used as default if no trigger is matched. |
-| _extraInfo        | any             | Optional | The extra information of linked to the message.              |
-| responseMatcher   | ResponseMatcher | Required | The respnse matcher used to check whether a trigger's condition is matched |
+| _defaultTriggerId | number          | Required | The ID of trigger that will be used as default if no trigger is matched. |
+| _extraInfo        | any             | Optional | The extra information linked to the message.              |
+| responseMatcher   | ResponseMatcher | Required | The response matcher used to check whether a trigger's condition is matched |
 | _exclusiveOption  | boolean         | Optional | Temporary property to solve the "Other" option in multi-select question. If true, the responseMatcher for a multi-select question will be partial matcher (MatchPartialResponse). |
 
 
@@ -71,7 +71,7 @@ public findTriggerById(id: number)
 
 #### Description
 
-The method findTriggerById returns a Tirgger object whose id equals to the specific number.
+The method findTriggerById returns a Trigger object whose ID equals the specific number.
 
 
 
@@ -83,7 +83,7 @@ The method findTriggerById returns a Tirgger object whose id equals to the speci
 
 #### Return Value
 
-A Trigger object whose id mathes the given id.
+A Trigger object whose ID matches the given ID.
 
 
 <br/>
@@ -100,19 +100,19 @@ public findTrigger(responsePath: ResponsePath): Trigger|never
 
 #### Description
 
-The method findeTrigger returns a Tirgger that should be triggerd according to a specific response path.
+The method findeTrigger returns a Trigger that should be triggered according to a specific response path.
 
 
 
 #### Parameters
 
-**responsePath**: The user's response of the message. (???how to explain it?)
+**responsePath**: The user's response to the message. (???how to explain it?)
 
 
 
 #### Return Value
 
-A Trigger object whose condition is mathed by the response matcher under the given response path. If no trigger's condition is matched, return the trigger whose id equals to the defaultTriggerId of the message.
+A Trigger object whose condition is matched by the response matcher under the given response path. If no trigger's condition is matched, return the trigger whose ID equals to the defaultTriggerId of the message.
 
 
 
@@ -128,13 +128,13 @@ public getDefaultTrigger()
 
 #### Description
 
-The method getDefaultTrigger returns the default Tirgger whose id is the defaultTriggerId of the message.
+The method getDefaultTrigger returns the default Trigger whose ID is the defaultTriggerId of the message.
 
 
 
 #### Return Value
 
-A Trigger object whose id equals to the defaultTriggerId of the message.
+A Trigger object whose ID equals to the defaultTriggerId of the message.
 
 
 <br/>
