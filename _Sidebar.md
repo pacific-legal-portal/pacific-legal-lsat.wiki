@@ -33,7 +33,7 @@
 * [TodoSection](TodoSection)
 * [ResultPage](ResultPage)
 * [TodoComponent](TodoComponent)
-* [QuestionRepo](QusetionRepo)
+* [QuestionRepo](QuestionRepo)
 
  #### [Current limitations](Current_limitations)
 

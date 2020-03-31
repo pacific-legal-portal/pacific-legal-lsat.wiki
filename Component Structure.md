@@ -116,3 +116,11 @@ It shows the corresponding result content under a specific tab. Different sub-co
 
 **QuestionRepo**: The review of selected anwers to each question in a specific sub-module, and the related legal information of that question. If the a tab of sub-module is selected, render this with corresponding result data list. See more detailed component specification in: [QuestionRepo](QuestionRepo).
 
+ <br/>
+
+ <br/>
+
+### GlossaryPage
+
+This is the component of the glossary page. The glossary page lists explanation of legal terms. To add more terms, you can see [How to add a new term in glossary page](Adding-a-Term-to-Glossary).
+
