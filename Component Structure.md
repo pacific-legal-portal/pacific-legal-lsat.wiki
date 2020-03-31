@@ -6,7 +6,7 @@ The application is composed with React components. There are four top components
 
 Here is the high level component structure of the overview application:
 
-![high level component structure](/Users/ye_lan/Documents/courses/project 2/last-documentation/img/high-level-component-structure.png)
+![high level component structure](img/high-level-component-structure.png)
 
 
 
