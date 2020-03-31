@@ -6,7 +6,7 @@ The detailed data design of option-related classes and interface.
 
 ## TriggerData
 
-The Interface of pure trigger data used to create a new trigger.
+The interface of pure trigger data used to create a new trigger.
 
 ### Props
 
