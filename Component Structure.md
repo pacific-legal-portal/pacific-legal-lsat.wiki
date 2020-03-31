@@ -30,19 +30,19 @@ You can see more detailed component specification in: [ChatbotPage](ChatbotPage)
 
 The centre area for survey displaying, it includes two parts:
 
-**ChatbotMessage**: Messages from the chatbot, used to display intruducing information, questions, feedback to some option and the content of extra information. It's the left part of a conversation, having a bot avatar and a message bubble.
+- **ChatbotMessage**: Messages from the chatbot, used to display intruducing information, questions, feedback to some option and the content of extra information. It's the left part of a conversation, having a bot avatar and a message bubble.
 
-**UserMessage**: Area accepts user input. It has options of a question and a request button for extra information, if exist. As user click one of the button in this area, the survey will take corresponding action.
+- **UserMessage**: Area accepts user input. It has options of a question and a request button for extra information, if exist. As user click one of the button in this area, the survey will take corresponding action.
 
  <br/>
 
-### ProgressBar
+#### ProgressBar
 
 The left area for progress tracking. The progress bar shows which module and sub-module is the current one, and tells where the user is in each sub-module. The progress bar updates every time after a new chatbot message popped up.
 
  <br/>
 
-### TodoSection
+#### TodoSection
 
 The right area for todo items displaying. It records things the user need to do as the user go through the survey. These todo items are split into two boxes based on their priority, called *Do Now* and *Do Later*.
 
