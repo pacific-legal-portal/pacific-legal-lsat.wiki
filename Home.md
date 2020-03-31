@@ -42,7 +42,7 @@ This documentation is all about the pacific-legal-lsat project. It gives both a 
 
    <br/>
 
-7. #### Component structure
+7. #### [Component structure](Component_Structure)
 
    Describing detailed structure of each react components - what does it do, how it works...
 
