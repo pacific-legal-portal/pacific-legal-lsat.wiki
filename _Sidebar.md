@@ -6,11 +6,11 @@
 
  #### [General architecture](General_architecture)	 
 
- #### [All about Conversational Surveys](All_about_Conversational_Surveys)
+ #### [All about Conversational Surveys](All-about-Conversational-Surveys)
 
  #### [How to make a survey](How_to_make_a_survey)
 
-* [Adding a Message](Adding_a_Message)
+* [Adding a Message](Adding-a-Message)
 
 * [Rules & Functionality](Rules_&_Functionality)
 
