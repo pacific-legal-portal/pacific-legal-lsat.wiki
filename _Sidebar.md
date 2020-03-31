@@ -27,7 +27,13 @@
  #### [Component structure](Component_structure)
 
 * [ChatbotPage](ChatbotPage)
+* [ChatbotMessage](ChatbotMessage)
+* [UserMessage](UserMessage)
+* [ProgressBar](Progressbar)
+* [TodoSection](TodoSection)
 * [ResultPage](ResultPage)
+* [TodoComponent](TodoComponent)
+* [QuestionRepo](QusetionRepo)
 
  #### [Current limitations](Current_limitations)
 
