@@ -1,6 +1,6 @@
 # ChatbotMessage
 
-This component shows the meesages from the chatbot, including introduction information, questions, replies and extra information.
+This component shows the messages from the chatbot, including introduction information, questions, replies and extra information.
 
 ### Props
 
