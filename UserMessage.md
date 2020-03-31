@@ -1,6 +1,6 @@
 # UserMessage
 
-This component accepts user input. It has options of a question and a request button for extra information, if exists.
+This component accepts user input. It includes options for questions and a request button for extra information, if exists.
 
 ### Props
 
