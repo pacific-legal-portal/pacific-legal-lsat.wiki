@@ -6,7 +6,7 @@ The detailed data design of classes and interface for a single response item.
 
 ## ResponseItemData
 
-Interface of pure response item data, used to create a new ResponseItem. Records the selected options of an specific questions and the id of that question.
+The interface of pure response item data used to create a new ResponseItem. Records the selected options of specific questions and the id of that question.
 
 ### Props
 
@@ -28,7 +28,7 @@ Response item class.
 | Name       | Type     | Require  | Description                                                  |
 | ---------- | -------- | -------- | ------------------------------------------------------------ |
 | _messageId | number   | Required | The id of a question answered by the user.                   |
-| _optionIds | number[] | Required | An array of ids of user selected options of the message with messageId. |
+| _optionIds | number[] | Required | An array of ids of user-selected options of the message with messageId. |
 
 <br/>
 
