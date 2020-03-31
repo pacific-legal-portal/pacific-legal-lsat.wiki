@@ -1,6 +1,6 @@
 # QuestionRepo
 
-This component shows the review of selected anwers to each question in a specific sub-module, and the related legal information of that question.
+This component shows the selected answers to each question in a specific sub-module, and the related legal information for that question.
 
 ### Props
 
