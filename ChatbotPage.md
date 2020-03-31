@@ -12,7 +12,7 @@ This component works as a controller of the survey, handling all logic related t
 public handleSingleSelectResponse(questionId: any, selectedOptionId: any)
 ```
 
-This method is called when a user select an option of a single select question. If the the question is active, it will: 
+This method is called when a user selects an option of a single select question. If the the question is active, it will: 
 
 1. call the `markOptionIdSelected` to highlight the selected option.
 2. call the `processSelectedOptions` to update the survey and the context data for results.
@@ -25,7 +25,7 @@ This method is called when a user select an option of a single select question. 
 public handleMultiSelectSubmit(questionId: any)
 ```
 
-This method is called when a user select an option of a multi select question. If the the question is active, it will call the `markOptionIdSelected` to highlight the selected option.
+This method is called when a user selects an option from a multi select question. If the the question is active, it will call the `markOptionIdSelected` to highlight the selected option.
 
 <br/>
 
@@ -35,7 +35,7 @@ This method is called when a user select an option of a multi select question. I
 public handleMultiSelectSubmit(questionId: any)
 ```
 
-This method is called when a user click the SUBMIT button of a multi select question. If the the question is active and at least one options is selected, it will call the `processSelectedOptions` to update the survey and the context data for results.
+This method is called when a user clicks the SUBMIT button of a multi select question. If the the question is active and at least one option is selected, it will call the `processSelectedOptions` to update the survey and the context data for results.
 
 <br/>
 
@@ -45,7 +45,7 @@ This method is called when a user click the SUBMIT button of a multi select ques
 public handleMultiSelectSubmit(questionId: any)
 ```
 
-This method is called when a user click the button to request an extra information. If the the question is active, it will display the content of extra information and repeat the current question.
+This method is called when a user clicks the button to request extra information. If the the question is active, it will display the content of extra information and repeat the current question.
 
 <br/>
 
@@ -71,7 +71,7 @@ This method is to update the survey and the context data for results. It:
 private updateResponsePath(responseItem: any)
 ```
 
-This method is to add a response item, that records the selected options of a question, to the response path.
+This method is used to add a response item (that records the selected options of a question) to the response path.
 
 <br/>
 
@@ -81,7 +81,7 @@ This method is to add a response item, that records the selected options of a qu
 private updateState(message: any, todo: any, reminder: any)
 ```
 
-This method is to update the message list with a reply, and add a do now or do later item, if exist, to the corresponding list.
+This method is used to update the message list with a reply, and add a do now or do later item, if they exist, to the corresponding list.
 
 <br/>
 
@@ -91,7 +91,7 @@ This method is to update the message list with a reply, and add a do now or do l
 getNextAction(trigger: any)
 ```
 
-This method is to get action information of a triggered trigger. 
+This method used is to get action information from a triggered trigger. 
 
 1. If the action is "exit", return `-1`.
 2. If the actions is "nextQuestion", return current sub-module id and next question id.
@@ -105,7 +105,7 @@ This method is to get action information of a triggered trigger.
  public displayNextMessage(next: any)
 ```
 
-This method is to control the survey's perfomance based on the information about next action.  
+This method is used to control the survey's performance based on the information about next action.  
 
 1. If `next` is  `-1`, it converts the result context to base64 string and goes to the result page.
 2. Otherwise, it adds the next message to the message list, updates the sub-module, and update the progress bar. If the next message is an AutoPlayMessage, it will call itself again.
@@ -118,7 +118,7 @@ This method is to control the survey's perfomance based on the information about
 private isInactiveQuestion(questionId: number)
 ```
 
-This method is to check whether the user clicks an acitve question. If the clicked question is the current question, which is the lastest one from the chatbot, it returns `true`. Otherwise it returns `false`.
+This method is used to check whether the user clicked an active question. If the clicked question is the current question, which is the lastest one from the chatbot, it returns `true`. Otherwise it returns `false`.
 
 <br/>
 
@@ -128,7 +128,7 @@ This method is to check whether the user clicks an acitve question. If the click
 isEmptySelection()
 ```
 
-This method is to check whether the user has selected at least one option when the SUBMIT button of a multi select question is clicked. If so, return `true`; Otherwise reutrn `false`.
+This method is used to check whether the user has selected at least one option when the SUBMIT button of a multi select question is clicked. If so, return `true`; Otherwise return `false`.
 
 <br/>
 
@@ -138,7 +138,7 @@ This method is to check whether the user has selected at least one option when t
 public updateProgressBar(index: any) 
 ```
 
-This method is to calculate where is the user in a specific sub-module, and update the progress bar.
+This method is used to calculate where the user is within a specific sub-module, and update the progress bar.
 
 <br/>
 
@@ -148,5 +148,5 @@ This method is to calculate where is the user in a specific sub-module, and upda
 public scrollToBottom() 
 ```
 
-This method is to scroll the latest message into view. It's called whenever the message list is updated.
+This method is used to scroll the latest message into view. It's called whenever the message list is updated.
 
