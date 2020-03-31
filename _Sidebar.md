@@ -26,5 +26,8 @@
 
  #### [Component structure](Component_structure)
 
+* [ChatbotPage](ChatbotPage)
+* [ResultPage](ResultPage)
+
  #### [Current limitations](Current_limitations)
 
