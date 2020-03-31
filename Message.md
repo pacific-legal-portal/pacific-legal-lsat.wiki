@@ -26,7 +26,7 @@ Interface of pure message data, used to create a new message.
 
 ### Props
 
-| Name             | Type        | Require  | Description                                                  |
+| Name             | Type        | Required  | Description                                                  |
 | ---------------- | ----------- | -------- | ------------------------------------------------------------ |
 | type             | MessageType | Required | Tells the type of a message.                                 |
 | id               | number      | Required | Unique identifier of a message                               |
