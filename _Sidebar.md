@@ -18,7 +18,7 @@
 * [ResponseItem](ResponseItem)
 * [ResponsePath](ResponsePath)
 
- #### [Component structure](Component-structure)
+ #### [Component structure](Component-Structure)
 
 * [ChatbotPage](ChatbotPage)
 * [ChatbotMessage](ChatbotMessage)
