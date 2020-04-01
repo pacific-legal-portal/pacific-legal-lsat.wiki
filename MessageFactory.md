@@ -28,7 +28,7 @@ The method createMessageFromData creates a new message generated from the given 
 
 #### Return Value
 
-A Subclass object of Message whose value of each property equals to the corresponding field in the passed in MessageData object. If the creating failed, return an Error.
+A Subclass object of Message whose value of each property equals to the corresponding field passed in the MessageData object. If the creating failed, return an Error.
 
 
 
