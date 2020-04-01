@@ -1,7 +1,5 @@
 #### [Home](Home)	 
 
- #### [Introduction](Introduction)	 
-
 #### [Technical Overview](Technical-Overview)	
 
  #### [General Architecture](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/General-Architecture)	 
