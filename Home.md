@@ -34,6 +34,8 @@ This documentation is all about the pacific-legal-lsat project. It gives both a 
 
 6. #### [Survey Mechanics Examples](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/Survey-Mechanics)
 
+    Listing a few Survey Mechanics Examples
+
    <br/>
 
 6. #### [Domain model](Domain-model)
