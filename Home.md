@@ -54,6 +54,6 @@ This documentation is all about the pacific-legal-lsat project. It gives both a 
 
    <br/>
 
-9. #### (Possible Future extensions)[https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/Extensions]
+9. #### [Possible Future extensions](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/Extensions)
 
    Some suggestions on the possible future expansion and development directions are discussed
