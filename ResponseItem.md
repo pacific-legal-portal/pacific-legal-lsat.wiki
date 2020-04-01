@@ -6,14 +6,14 @@ The detailed data design of classes and interface for a single response item.
 
 ## ResponseItemData
 
-The interface of pure response item data used to create a new ResponseItem. Records the selected options of specific questions and the id of that question.
+The interface of pure response item data used to create a new ResponseItem. It records the selected options of specific questions and the ID of that question.
 
 ### Props
 
 | Name      | Type     | Require  | Description                                                  |
 | --------- | -------- | -------- | ------------------------------------------------------------ |
-| messageId | number   | Required | The id of a question answered by the user.                   |
-| optionIds | number[] | Required | An array of ids of options selected (or expected to be selected) by the user of the message with messageId. |
+| messageId | number   | Required | The ID of a question answered by the user.                   |
+| optionIds | number[] | Required | An array of IDs of options selected (or expected to be selected) by the user of the message with messageId. |
 
 <br/>
 
@@ -27,8 +27,8 @@ Response item class.
 
 | Name       | Type     | Require  | Description                                                  |
 | ---------- | -------- | -------- | ------------------------------------------------------------ |
-| _messageId | number   | Required | The id of a question answered by the user.                   |
-| _optionIds | number[] | Required | An array of ids of user-selected options of the message with messageId. |
+| _messageId | number   | Required | The ID of a question answered by the user.                   |
+| _optionIds | number[] | Required | An array of IDs of user-selected options of the message with messageId. |
 
 <br/>
 
@@ -42,13 +42,13 @@ public findResponseOption(optionId: number):boolean
 
 #### Description
 
-The method findResponseOption tells whether a specific option id exists in a response item.
+The method findResponseOption tells whether a specific option ID exists in a response item.
 
 
 
 #### Parameters
 
-**optionId**: The ID of the target option to find. The ID is number which is unique to the options.
+**optionId**: The ID of the target option to find. The ID is a number which is unique to the option.
 
 
 
@@ -76,7 +76,7 @@ static createResponseItemFromData (responseItemData: ResponseItemData)
 
 #### Description
 
-The method createResponseItemFromData creates a new response item that generated from the given data.
+The method createResponseItemFromData creates a new response item generated from the given data.
 
 
 
@@ -88,4 +88,4 @@ The method createResponseItemFromData creates a new response item that generated
 
 #### Return Value
 
-A  Response object whose value of each properties equals to the corresponding field in the passed in ResponseItemData object.
+A Response object whose value of each properties equals to the corresponding field passed the in ResponseItemData object.
