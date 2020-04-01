@@ -14,7 +14,7 @@
 * [Adding a Term to Glossary](Adding-a-Term-to-Glossary)
 * [Rules & Functionality](Rules_&_Functionality)
 
- #### [Domain model](Domain_model)
+ #### [Domain model](Domain-model)
 
 * [Message](Message)
 * [MessageFactory](MessageFactory)

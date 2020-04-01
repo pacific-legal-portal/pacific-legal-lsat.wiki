@@ -36,7 +36,7 @@ This documentation is all about the pacific-legal-lsat project. It gives both a 
 
    <br/>
 
-6. #### Domain model
+6. #### [Domain model](Domain-model)
 
    Describing detailed data structure design used in the project. Including explanation of properties and methods in each class and interface.
 
