@@ -1,3 +1,6 @@
+[[https://github.com/pacific-legal-portal/pacific-legal-lsat/blob/master/diagrams/figure5.png|alt=architecture]]
+
+
 ## Presentational Components
 These components have very little logic or state in them, they're almost strictly for formatting parts of the view. 
 
