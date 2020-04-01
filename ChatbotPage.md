@@ -1,6 +1,6 @@
 # ChatbotPage
 
-This component works as a controller of the survey, handling all logic related to user input.
+This component works as a controller of the survey, handling all logic related to the user's input.
 
 
 
@@ -59,9 +59,9 @@ This method is to update the survey and the context data for results. It:
 
 1. calls `updateResponsePath` to update the responsePath,
 2. calls `updateContext`(in [ResultContextProvider](ResultContextProvider) class) to add a result Item to the context,
-3. calls  `updateState` to update the message list with a reply and todo item, if exist,
+3. calls  `updateState` to update the message list with a reply and todo item, if exists,
 4. calls `getNextAction` to get information about the action the survey should take next,
-5. calls `displayNextMessage` to control the survey's perfomance based on the action information.
+5. calls `displayNextMessage` to control the survey's performance based on the action information.
 
 <br/>
 
@@ -107,8 +107,8 @@ This method used is to get action information from a triggered trigger.
 
 This method is used to control the survey's performance based on the information about next action.  
 
-1. If `next` is  `-1`, it converts the result context to base64 string and goes to the result page.
-2. Otherwise, it adds the next message to the message list, updates the sub-module, and update the progress bar. If the next message is an AutoPlayMessage, it will call itself again.
+1. If `next` is  `-1`, it converts the result context to base64 string and goes to the results page.
+2. Otherwise, it adds the next message to the message list, updates the sub-module, and updates the progress bar. If the next message is an AutoPlayMessage, it will call itself again.
 
 <br/>
 
