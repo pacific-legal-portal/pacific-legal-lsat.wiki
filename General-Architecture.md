@@ -54,7 +54,7 @@ It's only after a certain point of necessary complexity, that servers can be use
 Additionally, we didn't want to sink resources into a more complex architecture at a time because it was unclear whether we were building the right thing. We decided that experimenting with the core functionality, getting user feedback, and figuring out the overall product direction was more valuable than building and maintaing a server, which would slow down the rate of feature output. 
 
 
-## why did we use TypeScript?
+## Why did we use TypeScript?
 Our choice to use TypeScript is possibly the best technical decision we made throughout the development of this project and the reasoning is two fold: 
 
 1. Schema Validation - We needed some sort of mechanism for schema validation. Inputting the survey content manually is quite an error prone process; it's easy to forget an object here, or use a string instead of an array there. Using Typescript, we know right away that an object is invalid and we know why. From there, it's easy to fix the error, and continue developing without being slowed down. 
