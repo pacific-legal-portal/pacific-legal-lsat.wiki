@@ -4,7 +4,7 @@
 
 #### [Technical Overview](Technical-Overview)	
 
- #### [General architecture](General_architecture)	 
+ #### [General architecture](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/General-Architecture)	 
 
  #### [All about Conversational Surveys](All-about-Conversational-Surveys)
 
