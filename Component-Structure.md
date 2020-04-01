@@ -46,8 +46,7 @@ The section that gives information about the features and background of the self
 
 The menu of modules included in the survey. For users who don't want to go through the whole survey, they can choose a single module here to take.
 
-*NOTE:* Now only the PRIVACY&CONFIDENTIALITY module works. If you want to develop more modules, see [How to add a new module](Adding-a-Module).
-
+*NOTE:* Now only the PRIVACY&CONFIDENTIALITY module works.
 
 
 ### ChatbotPage
