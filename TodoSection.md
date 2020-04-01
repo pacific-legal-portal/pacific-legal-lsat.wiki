@@ -1,6 +1,6 @@
 # TodoSection
 
-This component displays the do now and do later items generated based on the user's answers.
+This component displays the "do now" and "do later" items generated based on the user's answers.
 
 
 
