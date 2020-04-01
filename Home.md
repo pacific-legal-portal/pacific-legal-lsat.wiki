@@ -6,7 +6,7 @@ This documentation is all about the pacific-legal-lsat project. It gives both a 
 
 <br/>
 
-1. #### [Introduction of this project](Introduction). 
+1. #### [Introduction of this project](https://github.com/pacific-legal-portal/pacific-legal-lsat#lsalt-20--legal-compliance-simplified). 
 
    Explaining the background of this project, what this project does and how it works in general.
 
