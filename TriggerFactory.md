@@ -18,7 +18,7 @@ static createTriggersFromData(triggerDatas: TriggerData[])
 
 #### Description
 
-The method createTriggersFromData creates a new array of tiggers that generated from the given trigger data list .
+The method createTriggersFromData creates a new array of triggers generated from the given trigger data list.
 
 
 
@@ -30,7 +30,7 @@ The method createTriggersFromData creates a new array of tiggers that generated 
 
 #### Return Value
 
-A  array of Trigger object.
+A array of Trigger object.
 
 
 
@@ -46,7 +46,7 @@ static createTriggerFromData(triggerDatas: TriggerData[])
 
 #### Description
 
-The method createTriggersFromData creates a single tigger that generated from the given trigger data .
+The method createTriggersFromData creates a single trigger generated from the given trigger data.
 
 
 
@@ -58,7 +58,7 @@ The method createTriggersFromData creates a single tigger that generated from th
 
 #### Return Value
 
-A  Trigger object whose value of each properties equals to the corresponding field in the passed in TriggerData object.
+A  Trigger object whose value of each properties equals to the corresponding field passed in the TriggerData object.
 
 
 
