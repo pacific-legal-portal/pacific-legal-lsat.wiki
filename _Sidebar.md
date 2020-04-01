@@ -37,3 +37,4 @@
 
  #### [Limitations and Grievances](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/Limitations-and-Grievances)
 
+#### [Extensions](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/Extensions)
