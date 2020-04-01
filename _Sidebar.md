@@ -4,7 +4,7 @@
 
  #### [General Architecture](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/General-Architecture)	 
 
- #### [How to make a survey](How_to_make_a_survey)
+ #### [Adding a Simple Survey](https://github.com/pacific-legal-portal/pacific-legal-lsat#adding-a-simple-survey)
 
  #### [Domain model](Domain-model)
 
