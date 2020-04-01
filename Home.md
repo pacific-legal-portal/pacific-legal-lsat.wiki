@@ -26,11 +26,15 @@ This documentation is all about the pacific-legal-lsat project. It gives both a 
 
 5. #### [Instructions to make a survey](https://github.com/pacific-legal-portal/pacific-legal-lsat#adding-a-simple-survey)
 
+
+
    Giving instructions to help you make a survey or extend the exist survey. Like how to add a new message or a new sub-module.
 
    <br/>
 
 6. #### [Survey Mechanics Examples](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/Survey-Mechanics)
+
+   <br/>
 
 6. #### [Domain model](Domain-model)
 
