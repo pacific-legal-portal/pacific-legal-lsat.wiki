@@ -9,7 +9,7 @@ The detailed class design of ResponsePath. It represents a path that records the
 | Name          | Type                              | Require  | Description                                                  |
 | ------------- | --------------------------------- | -------- | ------------------------------------------------------------ |
 | _responseList | ResponseItem[]                    | Required | An array of ResponseItem.                                    |
-| _responseMap  | `{ [key: number]: ResponseItem }` | Required | A dictionary of ResponseItem. The key is the ID of a message. It's good for searching for a response item with a specific message id. |
+| _responseMap  | `{ [key: number]: ResponseItem }` | Required | A dictionary of ResponseItem. The key is the ID of a message. It's good for searching for a response item with a specific message ID. |
 
 <br/>
 
