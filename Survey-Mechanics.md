@@ -1,4 +1,4 @@
-The following are a few answers to common questions that arise:
+The following are a few answers to common questions about survey mechanics that might arise:
 
 ### How is 'the next question' chosen after the user submits an answer?
 Let trigger1 and trigger2 belong to the same question.
