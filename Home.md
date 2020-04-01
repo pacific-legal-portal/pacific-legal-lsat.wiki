@@ -48,12 +48,12 @@ This documentation is all about the pacific-legal-lsat project. It gives both a 
 
    <br/>
 
-8. #### Current Limitations
+8. #### [Limitations and Grievances](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/Limitations-and-Grievances)
 
-   Listing limitaions of the current version.
+   Listing limitations and grievances of the current version.
 
    <br/>
 
-9. #### Possible Future extensions 
+9. #### Possible Future extensions [https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/Extensions]
 
    Some suggestions on the possible future expansion and development directions are discussed
