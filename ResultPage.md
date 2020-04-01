@@ -12,7 +12,7 @@ This component works as a controller, dealing with all the logic related to resu
 public handleShareClick(event: any)
 ```
 
-This method is called when the user clicks the SHARE button. It copies the result page's link to clipboard, and shows a tooltip to inform the user.
+This method is called when the user clicks the SHARE button. It copies the results page link to clipboard, and shows a tooltip to inform the user.
 
 <br/>
 
@@ -45,7 +45,7 @@ This method is called when the user clicks the more info button on a specific to
 public scrollToQuestion(id: string)
 ```
 
-This method is used to scroll element with the given id into view and highlight it.
+This method is used to scroll the element with the given ID into view and highlight it.
 
 <br/>
 
@@ -55,7 +55,7 @@ This method is used to scroll element with the given id into view and highlight 
 public handleChange = (event: React.ChangeEvent<{}>, newValue: number)
 ```
 
-This method is called when the user click a tab. It switches to the tab whose value is `newValue` and renders the corresponding content under that tab.
+This method is called when the user clicks a tab. It switches to the tab whose value is `newValue` and renders the corresponding content under that tab.
 
 <br/>
 
@@ -75,5 +75,5 @@ This method is used to get a list of data used to render the view from the resul
 public getTabList() 
 ```
 
-This method is used to get tab list and corresponding content under each tab.
+This method is used to get a tab list and corresponding content under each tab.
 
