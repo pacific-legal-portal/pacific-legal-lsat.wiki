@@ -138,7 +138,7 @@ This method is used to check whether the user has selected at least one option w
 public updateProgressBar(index: any) 
 ```
 
-This method is used to calculate where the user is within a specific sub-module, and update the progress bar.
+This method is used to calculate where the user is within a specific sub-module, and updates the progress bar.
 
 <br/>
 
