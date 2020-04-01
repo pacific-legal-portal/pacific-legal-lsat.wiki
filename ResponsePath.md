@@ -9,7 +9,7 @@ The detailed class design of ResponsePath. It represents a path that records the
 | Name          | Type                              | Require  | Description                                                  |
 | ------------- | --------------------------------- | -------- | ------------------------------------------------------------ |
 | _responseList | ResponseItem[]                    | Required | An array of ResponseItem.                                    |
-| _responseMap  | `{ [key: number]: ResponseItem }` | Required | A dictionary of ResponseItem. The key is the id of a message. It's good for search a response item with a specific message id. |
+| _responseMap  | `{ [key: number]: ResponseItem }` | Required | A dictionary of ResponseItem. The key is the ID of a message. It's good for searching for a response item with a specific message id. |
 
 <br/>
 
@@ -27,21 +27,21 @@ public findMessageResponse(messageId: number, optionId: number)
 
 #### Description
 
-The method findMessageResponse tells whether a specific option of a message whose id is messageId is selected by the user.
+The method findMessageResponse tells whether a specific option of a message whose ID is messageId is selected by the user.
 
 
 
 #### Parameters
 
-**messageId**: The ID of the target message to locate in the `_responseMap`. The ID is number which is unique to the messages.
+**messageId**: The ID of the target message to locate in the `_responseMap`. The ID is a number which is unique to the message.
 
-**optionId**: The ID of the target option to find. The ID is number which is unique to the options.
+**optionId**: The ID of the target option to find. The ID is a number which is unique to the option.
 
 
 
 #### Return Value
 
-A boolean value. If the user selected the options whose id is `optionId`, return true; otherwise, return false.
+A boolean value. If the user selected the option whose ID is `optionId`, return true; otherwise, return false.
 
 <br/>
 
@@ -65,7 +65,7 @@ The method addResponseItem adds a response item to the end of the path.
 
 #### Parameters
 
-**responseItem**: A response item that records the selected options of a question.
+**responseItem**: A response item that records the selected option of a question.
 
 
 
@@ -81,17 +81,17 @@ public getMessageOptions(messageId: number): number[]|never
 
 #### Description
 
-The method getMessageOptions returns the selected options of a specific message.
+The method getMessageOptions returns the selected option of a specific message.
 
 
 
 #### Parameters
 
-**messageId**: The id of target message used to located in the  `_responseMap`. 
+**messageId**: The ID of target message used to located in the  `_responseMap`. 
 
 
 
 #### Return Value
 
-A number array of selected options ids of a given message. If failed to find the target message, return an Error.
+A number array of selected option IDs of a given message. If it fails to find the target message, it returns an Error.
 
