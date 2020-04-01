@@ -6,7 +6,7 @@
 
  #### [Adding a Simple Survey](https://github.com/pacific-legal-portal/pacific-legal-lsat#adding-a-simple-survey)
 
- #### [Survey Mechanics](Survey-machanics)
+ #### [Survey Mechanics](Survey-Mechanics)
 
  #### [Domain model](Domain-model)
 
