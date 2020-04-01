@@ -4,7 +4,7 @@
 
 #### [Technical Overview](Technical-Overview)	
 
- #### [General architecture](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/General-Architecture)	 
+ #### [General Architecture](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/General-Architecture)	 
 
  #### [All about Conversational Surveys](All-about-Conversational-Surveys)
 
@@ -35,5 +35,5 @@
 * [TodoComponent](TodoComponent)
 * [QuestionRepo](QuestionRepo)
 
- #### [Current limitations](Current_limitations)
+ #### [Limitations and Grievances](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/Limitations-and-Grievances)
 
