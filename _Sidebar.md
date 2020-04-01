@@ -4,8 +4,6 @@
 
  #### [General Architecture](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/General-Architecture)	 
 
- #### [All about Conversational Surveys](All-about-Conversational-Surveys)
-
  #### [How to make a survey](How_to_make_a_survey)
 
  #### [Domain model](Domain-model)
