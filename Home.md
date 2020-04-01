@@ -30,7 +30,7 @@ This documentation is all about the pacific-legal-lsat project. It gives both a 
 
    <br/>
 
-5. #### Instructions to make a survey
+5. #### [Instructions to make a survey](https://github.com/pacific-legal-portal/pacific-legal-lsat#adding-a-simple-survey)
 
    Giving instructions to help you make a survey or extend the exist survey. Like how to add a new message or a new sub-module.
 
