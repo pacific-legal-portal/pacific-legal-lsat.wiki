@@ -6,7 +6,7 @@ To create a new message, you should first translate the message script into [Mes
 
 There are three different types of messages, indicated by `type` ([MessageType](Message_Type)).
 
-Each question has a unique question id, as well as each option and trigger ids. If manually creating a new message, the id follows the pattern below:
+Each question has a unique question ID, as well as option and trigger IDs. If manually creating a new message, the ID follows the pattern below:
 
 ```
 question id: 1
