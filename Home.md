@@ -18,15 +18,9 @@ This documentation is all about the pacific-legal-lsat project. It gives both a 
 
    <br/>
 
-3. #### [General architecture of this project](General_architecture)
+3. #### [General architecture of this project](https://github.com/pacific-legal-portal/pacific-legal-lsat/wiki/General-Architecture)
 
    Describing the software design pattern we followed, the data structure of the survey and some main decisions made in development.
-
-   <br/>
-
-4. #### [Components of conversational survey](All_about_Conversational_Surveys)
-
-   Introducing all the components (concepts) that make up the conversational survey, and giving a high level overview of what these pieces are.
 
    <br/>
 
