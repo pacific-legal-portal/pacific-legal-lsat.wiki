@@ -2,7 +2,7 @@
 
 
 
-The detailed data design of message related classes and interface.
+The detailed data design of message-related classes and interface.
 
 
 
