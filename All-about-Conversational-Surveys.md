@@ -8,7 +8,7 @@
 
 The Message is the node in the flowchart, it has three types: Autoplay Message, Single Select Message and Multi-Select message.
 
-An autoplay message is simply a chatbot bubble. It has no options, and will automatically go to the next message without user input. It's usually some introduction information at the start of a sub-module.
+An autoplay message is simply a chatbot bubble. It has no options, and will automatically go to the next message without user input. This is usually introduction information at the start of a sub-module.
 
 An single select message is a question that can have one or more options, but only of them can be chosen. 
 
@@ -30,7 +30,7 @@ A multi-select message is a question that has more than one option, and the user
 
 
 
-Options are choices the user can select a single select message or multi-select message.
+Options are choices that the user can select within a single select message or multi-select message.
 
 <br/>
 
@@ -56,7 +56,7 @@ A trigger will be triggered when its condition matches the chosen answers. The m
 
 #### Default Trigger
 
-The Default trigger is the trigger that will be triggered without any validation if the chosen answers match with none of the triggers' expectedResponse. The purpose we have it is to significantly reduce the number of triggers we need for multi-select questions or single select question with many options, but only a few of the combination of options leads to different actions.
+The Default trigger is the trigger that will be triggered without any validation if the chosen answers match with none of the triggers' expectedResponse. The purpose for this is to significantly reduce the number of triggers we need for multi-select questions or single select question with many options, but when only a few of the combinations of options leads to a different action.
 
 For example, a multi-select question *Q1* has three options *A*, *B* and *C*, only if the user chooses "A&B" it will go to Q2, otherwise, it will go to Q3. In this case, we don't have to list all possible combinations of options as we identify a default trigger.
 
